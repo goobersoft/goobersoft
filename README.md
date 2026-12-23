@@ -50,3 +50,5 @@ has transitioned me from an actual programmer to more of a project manager role.
 I can read and write the code I see, and it is my job to instruct the AI to make
 tweaks. So far I have not touched the code it has written, and if I want to
 have any edits done, it will be done using a concise and simple prompt.
+
+asdf.
